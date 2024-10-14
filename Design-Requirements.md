@@ -1,5 +1,3 @@
-# IE Bank Corp - Bank Account Management System
-
 ## Introduction
 ### General System Description
 
