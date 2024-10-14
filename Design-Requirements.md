@@ -32,12 +32,10 @@ The system has a decoupled architecture, with separate frontend and backend comp
 
 ### Constraints
 - The frontend is developed in **Vue.js**, and the backend uses **Flask**. The test environment uses **SQLite**, but the production environment uses **PostgreSQL**.
-- **Git** must be used for version control, and **GitHub** must store the code. **GitHub Actions** will be used for the CI/CD pipeline.
 - The infrastructure for **UAT** and **Development** environments is deployed to Azure, with cost-effective resource plans:
   - **Azure PostgreSQL Flexible Server** (Standard_B1ms)
   - **Azure App Service Plan for Linux** (B1 Basic Plan)
 - The system must comply with banking industry standards, including **GDPR** for data privacy and security.
-- The project must be completed and tested by **October 14, 2024**.
 
 ---
 
