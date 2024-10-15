@@ -281,7 +281,7 @@ In the **Local Development** environment, developers work on individual features
 The **Cloud Development** environment on Azure allows for early-stage integration testing.
 
 #### Workflow:
-- GitHub Actions are triggered on commits to the **development** branch.
+- GitHub Actions are triggered on commits or PRs based on the branch.
 - Automated tests (unit, functional) are executed.
 - Successful builds deploy the frontend (Vue.js) and backend (Flask) to Azure App Services.
 - The managed PostgreSQL instance is used for persistent storage.
