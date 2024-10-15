@@ -306,7 +306,7 @@ Once the UAT testing is complete and all features are approved:
 
 ### Summary of Key Steps:
 1. **Local Development**: Developers work locally, validate changes, and push to GitHub.
-2. **Cloud Development**: Automated tests and deployment on commits to the **development** branch.
+2. **Cloud Development**: Automated tests and deployment on commits or PRs based on the branch.
 3. **UAT**: Final validation through user acceptance testing in the UAT environment before production.
 4. **Production Release**: Approved code is merged into **main** and deployed to production (future step).
 
