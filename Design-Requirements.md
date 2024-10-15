@@ -291,14 +291,14 @@ The **Cloud Development** environment on Azure allows for early-stage integratio
 The **UAT** environment closely mirrors production and is used for final validation.
 
 #### Workflow:
-- A pull request from **development** to **uat** triggers the deployment to the UAT environment.
+- A pull request triggers the deployment to the UAT environment.
 - GitHub Actions automate the build and deployment process.
 - The UAT environment includes end-to-end tests.
 - Business analysts perform user acceptance testing to validate all functionalities.
 
 ### Final Production Release
 Once the UAT testing is complete and all features are approved:
-- A final pull request from **uat** to **main** is created.
+- A final pull request to **main** is created.
 - Upon approval, GitHub Actions deploy the application to the production environment (not part of this document but for future reference).
 
 ### Rollback Strategy
