@@ -225,6 +225,7 @@ The Cloud Development Environment mirrors production, allowing early integration
 - **Frontend**: Vue.js hosted on Azure App Service. Automated deployment via GitHub Actions.
 - **Backend**: Flask hosted on Azure App Service with REST API exposed.
 - **Database**: PostgreSQL instance on Azure.
+- **Configuration**: Github secrets & environments variables.
 - **CI/CD Pipeline**: GitHub Actions automate builds and deployments upon commits to the development branch.
 - **Database Migration**: Handled with Flask-Migrate for schema changes.
 
