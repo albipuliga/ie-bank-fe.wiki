@@ -18,7 +18,7 @@ The infrastructure is managed using **Azure Resource Manager (ARM)** with **Bice
 The system has a decoupled architecture, with separate frontend and backend components:
 - **Frontend**: Developed using **Vue.js**, it provides the user interface where customers interact with the application. The frontend communicates with the backend through API calls over **HTTP/HTTPS**.
 - **Backend**: Built with **Flask**, the backend exposes a RESTful API that handles all business logic and operations. It processes requests from the frontend, interacts with the database, and ensures the correct data is returned to the user.
-- **Database**: Customer and account data is stored in a **PostgreSQL** database, hosted on the **Azure Database for PostgreSQL** service. The backend interacts with this database using **SQLAlchemy** for data retrieval, updates, and storage.
+- **Database**: Account data is stored in a **PostgreSQL** database, hosted on the **Azure Database for PostgreSQL** service. The backend interacts with this database using **SQLAlchemy** for data retrieval, updates, and storage.
 
 ## Assumptions and Constraints
 
