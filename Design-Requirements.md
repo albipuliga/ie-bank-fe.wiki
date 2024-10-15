@@ -359,8 +359,6 @@ Unit tests are used to verify the correct behavior of individual components, foc
   2. Update the `name`, `currency`, and `country` fields.
   3. Assert that the new values are correctly saved to the `Account` instance.
 
----
-
 ### Testing Tools and Frameworks
 - **Framework**: `pytest` is used for writing and running the tests.
 - **Flask Test Client**: Simulates HTTP requests to the API for functional testing.
